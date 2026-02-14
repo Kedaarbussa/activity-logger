@@ -1,0 +1,58 @@
+:root {
+  /* Colors */
+  --bg-color: #f8f5f2; /* Warm paper-like off-white */
+  --text-color: #2c2c2c; /* Soft charcoal for text */
+  --accent-color: #8b5cf6; /* Modern purple accent */
+  --border-color: #e0dcd9;
+  --secondary-text: #666;
+  --card-bg: #ffffff;
+  
+  /* Typography */
+  --font-serif: 'Merriweather', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Spacing */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-lg);
+}
+
+#root {
+  width: 100%;
+  max-width: 800px;
+}
+
+button, input, textarea {
+  font-family: var(--font-sans);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 4px;
+}
